@@ -6,7 +6,7 @@
 A fully responsive personal portfolio website designed to showcase my skills, projects, and professional experience in Data Science and Bioinformatics. This project demonstrates proficiency in modern web development technologies and follows industry-standard best practices for responsive design, accessibility, and user experience.
 
 ## 🚀 Live Portfolio
-👉 https://akanksha3-3.github.io/portfolio/
+👉 https://github.com/akanksha3-3/portfolio.git
 
 ---
 
